@@ -49,7 +49,7 @@ Sounds are synthesized with WebAudio — no audio files, no network.
 - `game/src/main.js` — bootstrap, state machine, game loop
 - `game/src/board.js` — the well: grid, gravity, word scoring
 - `game/src/letters.js` — letter values, tile spawning, seeded RNG
-- `game/src/words.js` — the dictionary (~450 common English words)
+- `game/src/words.js` — the dictionary (~330 common English words, 3–8 letters)
 - `game/src/render.js` — DOM rendering, selection, animations
 - `game/src/sound.js` — WebAudio blips
 - `game/src/shots.js` — seeded demo states for screenshots
